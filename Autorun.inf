@@ -1,0 +1,2 @@
+[autorun]
+open=rundll32.exe url,FileProtocolHandler index.htm
